@@ -1,1 +1,2 @@
 # Data-Analysis-Practicum-Program-By-Mayerfeld-Consulting
+#I took part in the Data Analyst Practicum Program offered by Mayerfeld Consulting, a management and business consulting firm based in Berlin, Germany. The program provided a hands-on, apprentice-style experience under expert supervision. I tackled real-world data challenges and developed my analytical and problem-solving skills. By engaging with the material and completing the prescribed homework, I was able to improve my proficiency in the analytical tools R and SQL.
